@@ -81,8 +81,8 @@ AI tools are part of how software gets built now, and I am adjusting with it. I 
 
 <div align="center">
 
-<img width="49%" alt="GitHub stats" src="profile-summary-card-output/tokyonight/3-stats.svg" />
-<img width="49%" alt="Most used languages" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+<img width="49%" alt="GitHub stats" src="profile-summary-card-output/github_dark/3-stats.svg" />
+<img width="49%" alt="Most used languages" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 
 ♟️ SLIIT Chess Team, FIDE 1493
 
