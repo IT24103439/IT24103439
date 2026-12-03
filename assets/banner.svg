@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Gayan Rajasinghe. Think twice, code once.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <style>
+    .name { font: 700 58px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f8fafc; }
+    .sub  { font: 400 23px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+    .mono { font: 500 26px Consolas, Menlo, monospace; fill: url(#accent); }
+    .step rect { fill: #0f172a; stroke: #334155; stroke-width: 1.5; animation: lit 6s infinite; }
+    .step text { font: 500 18px Consolas, Menlo, monospace; fill: #cbd5e1; text-anchor: middle; }
+    .s2 rect { animation-delay: 1.5s; }
+    .s3 rect { animation-delay: 3s; }
+    .s4 rect { animation-delay: 4.5s; }
+    @keyframes lit {
+      0%, 22% { stroke: #34d399; fill: #0f2a2a; }
+      25%, 100% { stroke: #334155; fill: #0f172a; }
+    }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .n2 { animation-delay: 0.6s; } .n3 { animation-delay: 1.2s; } .n4 { animation-delay: 1.8s; } .n5 { animation-delay: 2.4s; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+    .link { stroke-dasharray: 6 8; animation: flow 2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -28; } }
+  </style>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="8" height="300" rx="4" fill="url(#accent)"/>
+
+  <text x="64" y="102" class="name">Gayan Rajasinghe</text>
+  <text x="66" y="142" class="sub">Computer Science undergraduate · full-stack · backend · cloud</text>
+  <text x="66" y="192" class="mono">Think twice, code once.</text>
+  <rect class="cursor" x="432" y="170" width="13" height="26" fill="#34d399"/>
+
+  <g>
+    <g class="step s1" transform="translate(66,226)"><rect width="140" height="40" rx="10"/><text x="70" y="26">understand</text></g>
+    <g class="step s2" transform="translate(222,226)"><rect width="100" height="40" rx="10"/><text x="50" y="26">build</text></g>
+    <g class="step s3" transform="translate(338,226)"><rect width="100" height="40" rx="10"/><text x="50" y="26">test</text></g>
+    <g class="step s4" transform="translate(454,226)"><rect width="100" height="40" rx="10"/><text x="50" y="26">ship</text></g>
+  </g>
+
+  <g stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <path class="link" d="M900 80L1010 140L1110 90"/>
+    <path class="link" d="M1010 140L960 225"/>
+    <path class="link" d="M1010 140L1100 220"/>
+    <path class="link" d="M960 225L1100 220"/>
+  </g>
+  <g fill="#0f172a" stroke="url(#accent)" stroke-width="2.5">
+    <circle class="node" cx="900" cy="80" r="13"/>
+    <circle class="node n2" cx="1010" cy="140" r="19"/>
+    <circle class="node n3" cx="1110" cy="90" r="13"/>
+    <circle class="node n4" cx="960" cy="225" r="13"/>
+    <circle class="node n5" cx="1100" cy="220" r="13"/>
+  </g>
+  <circle cx="1010" cy="140" r="7" fill="#34d399"/>
+</svg>
