@@ -2,11 +2,11 @@
 
 <img src="assets/banner.svg" alt="Gayan Rajasinghe. Think twice, code once." width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&height=40&lines=I+build+backend+systems.;I+test+them+until+they+break.;Then+I+ship+them+to+the+cloud." alt="I build backend systems. I test them until they break. Then I ship them to the cloud." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=E8590C&center=true&vCenter=true&width=640&height=40&lines=I+build+backend+systems.;I+test+them+until+they+break.;Then+I+ship+them+to+the+cloud." alt="I build backend systems. I test them until they break. Then I ship them to the cloud." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gayan--rajasinghe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gayan-rajasinghe)
 [![Email](https://img.shields.io/badge/Email-raveenrajasinghe%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raveenrajasinghe@gmail.com)
-![Open to](https://img.shields.io/badge/Open%20to-SE%20internships-34d399?style=for-the-badge)
+![Open to](https://img.shields.io/badge/Open%20to-SE%20internships-e8590c?style=for-the-badge)
 
 </div>
 
@@ -75,15 +75,14 @@ AI tools are part of how software gets built now, and I am adjusting with it. I 
 ## Right now
 
 - Building a Learning Management System as the only developer.
-- Speeding up a 2-D Gaussian blur in C with OpenMP, MPI and CUDA for a parallel computing module.
 - Reading toward AI and machine learning.
 
 <div align="center"><img src="assets/divider.svg" width="70%" alt=""/></div>
 
 <div align="center">
 
-<img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=IT24103439&show_icons=true&hide_border=true&count_private=true&theme=tokyonight&title_color=38bdf8&icon_color=34d399" />
-<img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IT24103439&layout=compact&hide_border=true&langs_count=6&theme=tokyonight&title_color=38bdf8" />
+<img width="49%" alt="GitHub stats" src="profile-summary-card-output/tokyonight/3-stats.svg" />
+<img width="49%" alt="Most used languages" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 
 ♟️ SLIIT Chess Team, FIDE 1493
 

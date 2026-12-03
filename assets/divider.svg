@@ -1,14 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="12" viewBox="0 0 800 12" role="presentation">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.6"/>
-      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect x="0" y="5" width="800" height="2" fill="url(#g)"/>
-  <circle r="4" cy="6" fill="#34d399">
-    <animate attributeName="cx" values="40;760;40" dur="6s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
-  </circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="36" viewBox="0 0 792 36" role="presentation">
+  <style>
+    .run { animation: travel 18s linear infinite; }
+    @keyframes travel { from { transform: translateX(-30px); } to { transform: translateX(792px); } }
+    .hop { animation: hop 1.2s ease-in-out infinite; }
+    @keyframes hop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    .w { fill: #f8f8f8; stroke: #111111; stroke-width: 3; stroke-linejoin: round; }
+  </style>
+
+  <!-- one row of 33 squares, 24px each -->
+  <g transform="translate(0,10)">
+    <rect width="792" height="24" fill="#e3d6b6"/>
+    <g fill="#8a6244">
+      <rect x="24" width="24" height="24"/><rect x="72" width="24" height="24"/><rect x="120" width="24" height="24"/><rect x="168" width="24" height="24"/>
+      <rect x="216" width="24" height="24"/><rect x="264" width="24" height="24"/><rect x="312" width="24" height="24"/><rect x="360" width="24" height="24"/>
+      <rect x="408" width="24" height="24"/><rect x="456" width="24" height="24"/><rect x="504" width="24" height="24"/><rect x="552" width="24" height="24"/>
+      <rect x="600" width="24" height="24"/><rect x="648" width="24" height="24"/><rect x="696" width="24" height="24"/><rect x="744" width="24" height="24"/>
+    </g>
+    <rect width="792" height="24" fill="none" stroke="#444c56" stroke-width="1.5"/>
+  </g>
+
+  <!-- tiny white knight hopping along the row -->
+  <g class="run">
+    <g class="hop">
+      <g transform="translate(0,6) scale(0.5)">
+        <g class="w">
+          <path d="M14 38C14 30 18 27 20 22C17 22 14 24 11 25L10 21C13 16 17 9 24 8L25 4L28 8C34 10 37 16 37 24C37 30 34 34 34 38Z"/>
+          <rect x="12" y="38" width="24" height="4" rx="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
 </svg>
